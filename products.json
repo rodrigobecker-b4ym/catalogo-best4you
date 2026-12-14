@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-10T22:05:44-03:00",
+ "gerado_em": "2026-12-14T19:19:06-03:00",
  "escopo_preco": "global",
  "produtos": [
   {
@@ -624,6 +624,13 @@
    "categoria": "Bebidas Nao Alcoolicas",
    "nome_busca": "suco kapo morango 200ml",
    "img": "747dd9194e979f0d.webp"
+  },
+  {
+   "nome": "SUCO KAPO MARACUJA 200ML",
+   "preco": 3.89,
+   "categoria": "Bebidas Nao Alcoolicas",
+   "nome_busca": "suco kapo maracuja 200ml",
+   "img": null
   },
   {
    "nome": "BEBIDA PIRAKIDS CHOCOLATE 200ML",
@@ -1691,35 +1698,35 @@
   },
   {
    "nome": "YOKITOS PRESUNTO",
-   "preco": 5.49,
+   "preco": 6.49,
    "categoria": "Salgadinhos",
    "nome_busca": "yokitos presunto",
    "img": "3efc9ad191eae5ad.webp"
   },
   {
    "nome": "YOKITOS QUEIJO",
-   "preco": 5.49,
+   "preco": 6.49,
    "categoria": "Salgadinhos",
    "nome_busca": "yokitos queijo",
    "img": "770fbde38edcda96.webp"
   },
   {
    "nome": "YOKITOS QUEIJO REDINHA",
-   "preco": 5.49,
+   "preco": 6.49,
    "categoria": "Salgadinhos",
    "nome_busca": "yokitos queijo redinha",
    "img": "b5aea0840bba9d1c.webp"
   },
   {
    "nome": "YOKITOS QUEIJO TUBINHO",
-   "preco": 5.49,
+   "preco": 6.49,
    "categoria": "Salgadinhos",
    "nome_busca": "yokitos queijo tubinho",
    "img": "99166528e914aea3.webp"
   },
   {
    "nome": "YOKITOS QUEIJO TUBO",
-   "preco": 5.49,
+   "preco": 6.49,
    "categoria": "Salgadinhos",
    "nome_busca": "yokitos queijo tubo",
    "img": "d3cda0fc735a837c.webp"
@@ -3399,7 +3406,7 @@
   },
   {
    "nome": "BEBIDA MONSTER ULTRA",
-   "preco": 13.99,
+   "preco": 14.89,
    "categoria": "Bebidas Nao Alcoolicas",
    "nome_busca": "bebida monster ultra",
    "img": "daf323cf14685134.webp"
@@ -3587,6 +3594,13 @@
    "img": "79191e6050eccedf.webp"
   },
   {
+   "nome": "MAIONESE ODERICH SACHE 200ML",
+   "preco": 4.89,
+   "categoria": "Mercearia",
+   "nome_busca": "maionese oderich sache 200ml",
+   "img": null
+  },
+  {
    "nome": "MONSTER RIO PUNCH LATAO 473ML",
    "preco": 14.89,
    "categoria": "Bebidas Nao Alcoolicas",
@@ -3732,6 +3746,13 @@
    "categoria": "Bebidas Alcoolicas",
    "nome_busca": "skol beats vermelha long neck",
    "img": "5f31d5a6535c142e.webp"
+  },
+  {
+   "nome": "YOKITOS ORIGINAL",
+   "preco": 6.49,
+   "categoria": "Salgadinhos",
+   "nome_busca": "yokitos original",
+   "img": null
   }
  ]
 }
