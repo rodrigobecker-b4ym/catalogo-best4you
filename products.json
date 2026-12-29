@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T16:46:45-03:00",
+ "gerado_em": "2026-12-29T16:33:31-03:00",
  "escopo_preco": "global",
  "produtos": [
   {
@@ -3557,6 +3557,13 @@
    "categoria": "Bebidas Alcoolicas",
    "nome_busca": "gin gordons pink",
    "img": "5074831b52d7e76d.webp"
+  },
+  {
+   "nome": "GUARANA ANTARTICA LATA 350ML",
+   "preco": 4.99,
+   "categoria": "Bebidas Nao Alcoolicas",
+   "nome_busca": "guarana antartica lata 350ml",
+   "img": null
   },
   {
    "nome": "KISLA ICE LIMAO",
